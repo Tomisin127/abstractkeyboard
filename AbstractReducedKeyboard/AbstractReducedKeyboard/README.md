@@ -1,5 +1,8 @@
 # Abstract Keyboard
 
+<img width="591" height="289" alt="image" src="https://github.com/user-attachments/assets/b73651ae-ae8f-44b1-b096-1e273d140dac" />
+
+
 An on-screen keyboard with **3-12 keys instead of 26**. Each key stands for several letters; a
 dictionary + language-model decoder works out the word you meant and types it into whatever
 application has the focus - Word, a browser, a terminal, a chat window.
