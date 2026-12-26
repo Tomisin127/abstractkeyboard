@@ -1,0 +1,20 @@
+W	boy	2
+W	in	3
+W	is	2
+W	man	2
+W	not	2
+W	the	3
+W	unto	1
+W	white	1
+W	yellow	1
+W	you	1
+B	boy in	2
+B	in white	1
+B	in yellow	1
+B	is not	2
+B	man in	1
+B	not the	1
+B	the boy	2
+B	the man	2
+B	yellow is	2
+B	you unto	1
